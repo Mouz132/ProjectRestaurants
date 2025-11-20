@@ -19,7 +19,7 @@ public class CustomerController {
     }
 
     @GetMapping("/customers/{id}")
-    public Customer getCustomersById(@PathVariable int id) {
+    public Customer getCustomersById(@PathVariable Long id) {
         return customerRepository.findById(id)
                 .orElseThrow(() -> new RuntimeException("Customer not found"));
     }
